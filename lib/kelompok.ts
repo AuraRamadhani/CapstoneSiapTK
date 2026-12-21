@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-13 | SF-06 Menentukan Kelompok Belajar
 import type { Prisma, PrismaClient } from '@/app/generated/prisma/client';
 import { tentukanKelompokDariTglLahir } from '@/lib/usia';
 

@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-13 | SF-06 Menentukan Kelompok Belajar
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { sesiSekarang } from '@/lib/sesi';

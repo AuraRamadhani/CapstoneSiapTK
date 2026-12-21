@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-17 | SF-11 Memilih Tema Pembelajaran
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { sesiSekarang } from '@/lib/sesi';

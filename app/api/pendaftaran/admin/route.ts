@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-16 | SF-09 Mendaftarkan Peserta Didik Onsite
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { NextResponse } from 'next/server';
 import { writeFile } from 'node:fs/promises';

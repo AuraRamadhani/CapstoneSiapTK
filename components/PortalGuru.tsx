@@ -1,3 +1,4 @@
+// [AR - SEBAGIAN] Aura: STK-17 (tema) & STK-18 (laporan perkembangan)
 'use client';
 /* eslint-disable @typescript-eslint/no-explicit-any -- bentuk respons API belum punya tipe bersama; ditandai untuk dirapikan bertahap. */
 
@@ -443,6 +444,7 @@ export default function PortalGuru({ namaGuru }: PortalGuruProps) {
     reader.readAsDataURL(file);
   };
 
+  // [AR] STK-18: input laporan perkembangan
   const simpanLaporan = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formAnakId) {
@@ -560,6 +562,7 @@ export default function PortalGuru({ namaGuru }: PortalGuruProps) {
     setFotoAktivitas(null);
   };
 
+  // [AR] STK-18: input laporan perkembangan
   const hapusLaporan = async (idLaporan: string) => {
     const lanjut = await konfirmasi({
       judul: 'Hapus Catatan Laporan',
@@ -600,6 +603,7 @@ export default function PortalGuru({ namaGuru }: PortalGuruProps) {
     }));
   };
 
+  // [AR] STK-17: tema pembelajaran
   const simpanTema = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formTema.namaTema.trim() || !formTema.mingguKe) {
@@ -678,6 +682,7 @@ export default function PortalGuru({ namaGuru }: PortalGuruProps) {
     });
   };
 
+  // [AR] STK-17: tema pembelajaran
   const hapusTema = async (idTema: string) => {
     const lanjut = await konfirmasi({
       judul: 'Hapus Tema Pembelajaran',

@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-30 | SF-10 Mengelola Arsip Digital
 'use client';
 
 import React, { useEffect, useState } from 'react';

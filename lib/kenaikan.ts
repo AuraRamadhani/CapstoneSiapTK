@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-28 | SF-19 Daftar Ulang, Lanjut Kelas, Kelulusan
 import type { Prisma, PrismaClient } from '@/app/generated/prisma/client';
 import { hitungUsia } from '@/lib/usia';
 

@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-28 | SF-19 Daftar Ulang, Lanjut Kelas, Kelulusan
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';

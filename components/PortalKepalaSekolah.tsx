@@ -1,3 +1,4 @@
+// [AR - SEBAGIAN] Aura: STK-31 (dashboard)
 'use client';
 /* eslint-disable @typescript-eslint/no-explicit-any, react-hooks/set-state-in-effect -- bentuk respons API belum punya tipe bersama; ditandai untuk dirapikan bertahap. */
 
@@ -79,6 +80,7 @@ export default function PortalKepalaSekolah() {
   const [pesan, setPesan] = useState('');
   const [loading, setLoading] = useState(true);
 
+  // [AR] STK-31: data dashboard kepala sekolah
   const muat = async () => {
     setLoading(true);
     try {

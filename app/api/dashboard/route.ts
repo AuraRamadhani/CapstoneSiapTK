@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-31 | EP-6 Modul Arsip, Dashboard & Administrasi
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { sesiSekarang } from '@/lib/sesi';

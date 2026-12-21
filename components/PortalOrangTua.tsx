@@ -1,3 +1,4 @@
+// [AR - SEBAGIAN] Aura: STK-15 (pesan jadwal kunjungan)
 'use client';
 /* eslint-disable @typescript-eslint/no-explicit-any, react-hooks/set-state-in-effect -- bentuk respons API belum punya tipe bersama; ditandai untuk dirapikan bertahap. */
 
@@ -273,6 +274,7 @@ export default function PortalOrangTua({
                 onsiteBookingCatatan ? `Catatan: ${onsiteBookingCatatan}` : "",
             ].filter(Boolean).join(" | ");
 
+            // [AR] STK-15: booking kunjungan
             const res = await fetch("/api/booking-kunjungan", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
@@ -390,6 +392,7 @@ export default function PortalOrangTua({
         try {
             const [sRes, bRes] = await Promise.all([
                 fetch("/api/slot-jadwal?future=1").then((r) => r.json()),
+                // [AR] STK-15: booking kunjungan
                 fetch("/api/booking-kunjungan").then((r) => r.json()),
             ]);
             if (sRes.success) setSlotList(sRes.data || []);
@@ -630,6 +633,7 @@ export default function PortalOrangTua({
 
             // Jika Onsite & memilih slot kedatangan, daftarkan booking slotnya
             if (jalurPendaftaran === "Onsite" && selectedOnsiteSlot) {
+                // [AR] STK-15: booking kunjungan
                 await fetch("/api/booking-kunjungan", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -719,6 +723,7 @@ export default function PortalOrangTua({
             setIsSubmitting(true);
             try {
                 // Buat booking dengan jenis BAYAR_SPP
+                // [AR] STK-15: booking kunjungan
                 const res = await fetch("/api/booking-kunjungan", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -789,6 +794,7 @@ export default function PortalOrangTua({
             }
             setIsSubmitting(true);
             try {
+                // [AR] STK-15: booking kunjungan
                 const res = await fetch("/api/booking-kunjungan", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -821,6 +827,7 @@ export default function PortalOrangTua({
         });
         if (!lanjut) return;
         try {
+            // [AR] STK-15: booking kunjungan
             const res = await fetch("/api/booking-kunjungan", {
                 method: "PATCH",
                 headers: { "Content-Type": "application/json" },
@@ -2700,6 +2707,7 @@ export default function PortalOrangTua({
                                                         <button
                                                             disabled={penuh || sudah}
                                                             onClick={async () => {
+                                                                // [AR] STK-15: booking kunjungan
                                                                 const res = await fetch("/api/booking-kunjungan", {
                                                                     method: "POST",
                                                                     headers: { "Content-Type": "application/json" },

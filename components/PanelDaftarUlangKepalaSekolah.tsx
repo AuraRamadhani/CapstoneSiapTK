@@ -1,3 +1,4 @@
+// [AR] Penanggung jawab: Aura | STK-28 | SF-19 Daftar Ulang, Lanjut Kelas, Kelulusan
 'use client';
 
 import React, { useEffect, useState } from 'react';
